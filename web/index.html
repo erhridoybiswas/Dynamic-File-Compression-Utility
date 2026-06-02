@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic File Compression Utility</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📦 Dynamic File Compression Utility</h1>
+    <p>Huffman Coding in your browser</p>
+  </header>
+
+  <main>
+    <div class="input-panel">
+      <h2>Input</h2>
+      <textarea id="inputText" rows="6" placeholder="Type or paste text here..."></textarea>
+      <div class="file-upload">
+        <label for="fileInput" class="btn-outline">Upload .txt file</label>
+        <input type="file" id="fileInput" accept=".txt">
+      </div>
+      <button id="compressBtn">Compress</button>
+      <button id="decompressBtn" disabled>Decompress</button>
+    </div>
+
+    <div class="output-panel">
+      <h2>Output</h2>
+      <div id="stats"></div>
+      <div id="codes"></div>
+      <textarea id="outputText" rows="4" readonly placeholder="Decompressed text will appear here..."></textarea>
+      <a id="downloadLink" class="btn-outline" style="display:none">⬇ Download Compressed File (.huff)</a>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
